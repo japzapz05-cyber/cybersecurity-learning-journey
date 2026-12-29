@@ -10,7 +10,7 @@ Teach -> practice on my own computer -> review quiz -> correct weak points -> re
 - [x] Lesson 2: Copy, move, permissions, grep and pipes
 - [x] Lesson 3: Networking basics
 - [x] Lesson 4: HTTP basics with curl
-- [ ] Lesson 5: Git basics (in progress)
+- [x] Lesson 5: Git basics
 - [ ] Hack The Box Academy free modules after foundations
 
 ## Safety rules

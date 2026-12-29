@@ -32,8 +32,13 @@ Commands: `curl -I https://example.com`, `curl -s https://example.com | head`.
 - HTTPS port 443 secure. HTTP port 80 not secure.
 - Headers are information about the page. Body is page content.
 
-## Lesson 5 - Git basics (in progress)
+## Lesson 5 - Git basics
 - Git saves file history locally. GitHub is a website to share Git projects.
 - `git --version`, `mkdir chief-git`, `cd chief-git`, `git init`, `ls -la`, `git status`.
 - `.git` hidden folder is Git history database.
 - No commits yet means no saved history snapshot yet.
+- Flow: edit -> `git status` -> `git diff` -> `git add` -> `git commit` -> `git log --oneline`.
+- `git init` creates project once. `git add` stages files for next snapshot. `git commit` saves local snapshot.
+- Untracked means Git sees file but does not track it yet. Modified red means changed not staged. Green staged means ready to commit.
+- Commit is local, not GitHub yet. `git push` sends commits to GitHub, `git pull` gets commits from GitHub.
+- First practice commits: Add README, Add learning note. Working tree clean.
