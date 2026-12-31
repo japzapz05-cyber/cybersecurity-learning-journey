@@ -1,68 +1,21 @@
 # Screenshots
 
-Cropped step screenshots. Personal information redacted: usernames, hostnames, IP addresses, emails, key data and fingerprints.
+Clean cropped step screenshots. Personal information redacted.
 
-## Lesson 03
+### Lesson01 Clean
+![Lesson01 Clean](screenshots/lesson01-clean.png)
 
-### Lesson03 01 Ip Addr
-![Lesson03 01 Ip Addr](screenshots/lesson03-01-ip-addr.png)
+### Lesson02 Clean
+![Lesson02 Clean](screenshots/lesson02-clean.png)
 
-### Lesson03 02 Ping Localhost
-![Lesson03 02 Ping Localhost](screenshots/lesson03-02-ping-localhost.png)
+### Lesson03 Clean
+![Lesson03 Clean](screenshots/lesson03-clean.png)
 
-### Lesson03 03 Ip Route
-![Lesson03 03 Ip Route](screenshots/lesson03-03-ip-route.png)
+### Lesson04 Clean
+![Lesson04 Clean](screenshots/lesson04-clean.png)
 
-### Lesson03 04 Ping Gateway
-![Lesson03 04 Ping Gateway](screenshots/lesson03-04-ping-gateway.png)
-
-### Lesson03 05 Dns Resolv Conf
-![Lesson03 05 Dns Resolv Conf](screenshots/lesson03-05-dns-resolv-conf.png)
-
-### Lesson03 06 Dns Getent Hosts
-![Lesson03 06 Dns Getent Hosts](screenshots/lesson03-06-dns-getent-hosts.png)
-
-### Lesson03 07 Listening Ports Ss
-![Lesson03 07 Listening Ports Ss](screenshots/lesson03-07-listening-ports-ss.png)
-
-## Lesson 04
-
-### Lesson04 01 Curl Headers
-![Lesson04 01 Curl Headers](screenshots/lesson04-01-curl-headers.png)
-
-### Lesson04 02 Curl Body
-![Lesson04 02 Curl Body](screenshots/lesson04-02-curl-body.png)
-
-## Lesson 05
-
-### Lesson05 01 Git Version
-![Lesson05 01 Git Version](screenshots/lesson05-01-git-version.png)
-
-### Lesson05 02 Git Init
-![Lesson05 02 Git Init](screenshots/lesson05-02-git-init.png)
-
-### Lesson05 03 Git Status No Commits
-![Lesson05 03 Git Status No Commits](screenshots/lesson05-03-git-status-no-commits.png)
-
-### Lesson05 04 Git Untracked Readme
-![Lesson05 04 Git Untracked Readme](screenshots/lesson05-04-git-untracked-readme.png)
-
-### Lesson05 05 Git Add Staged
-![Lesson05 05 Git Add Staged](screenshots/lesson05-05-git-add-staged.png)
-
-### Lesson05 06 Git Config
-![Lesson05 06 Git Config](screenshots/lesson05-06-git-config.png)
-
-### Lesson05 07 First Commit
-![Lesson05 07 First Commit](screenshots/lesson05-07-first-commit.png)
-
-### Lesson05 08 Git Diff
-![Lesson05 08 Git Diff](screenshots/lesson05-08-git-diff.png)
-
-### Lesson05 09 Second Commit Log
-![Lesson05 09 Second Commit Log](screenshots/lesson05-09-second-commit-log.png)
-
-## Lesson 07
+### Lesson05 Clean
+![Lesson05 Clean](screenshots/lesson05-clean.png)
 
 ### Lesson07 01 Check No Ssh Folder
 ![Lesson07 01 Check No Ssh Folder](screenshots/lesson07-01-check-no-ssh-folder.png)
