@@ -12,7 +12,7 @@ Teach -> practice on my own computer -> review quiz -> correct weak points -> re
 - [x] Lesson 4: HTTP basics with curl
 - [x] Lesson 5: Git basics
 - [x] Lesson 6: Identity and secrets theory
-- [ ] SSH key practice
+- [x] Lesson 7: SSH key practice
 - [ ] Hack The Box Academy free modules after foundations
 
 ## Safety rules
@@ -23,3 +23,4 @@ Teach -> practice on my own computer -> review quiz -> correct weak points -> re
 ## Lessons
 - [Lessons 1-5 notes](lessons/lessons-01-05.md)
 - [Lesson 6 identity and secrets](lessons/lesson-06-identity-secrets.md)
+- [Lesson 7 SSH keys](lessons/lesson-07-ssh-keys.md)
