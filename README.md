@@ -24,4 +24,5 @@ Teach -> practice on my own computer -> review quiz -> correct weak points -> re
 - [Lessons 1-5 notes](lessons/lessons-01-05.md)
 - [Lesson 6 identity and secrets](lessons/lesson-06-identity-secrets.md)
 - [Lesson 7 SSH keys](lessons/lesson-07-ssh-keys.md)
+- [Lesson 8 clone and push](lessons/lesson-08-clone-push.md)
 - [Screenshots](SCREENSHOTS.md)
